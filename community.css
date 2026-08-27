@@ -1,0 +1,324 @@
+@import url('https://fonts.googleapis.com/css2?family=Red+Rose:wght@300..700&display=swap');
+
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+   
+    
+}
+
+body{
+    overflow-x: hidden;
+     font-family: "Red Rose", serif;
+     font-weight: 400;
+}
+
+/* nav styling */
+
+.nav-wrapper{
+    padding: 40px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    background:#ffffff ;
+    width: 100%;
+    box-shadow: 1px 1px 5px rgba(128, 128, 128, 0.479);
+    height: 60px;
+}
+.nav-logo-img{
+    width: 234px;
+    height: 36px;
+}
+
+nav ul{
+    display: flex;
+    gap: 48px;
+}
+
+nav li{
+    list-style: none;
+}
+
+nav li a{
+    text-decoration: none;
+    color: #434343;
+    cursor: pointer;
+    transition: all 0.6s ease;
+}
+nav li a:hover{
+    color: #a02279;
+    border-bottom: 1px solid #a02279;
+}
+
+nav button{
+    width: 170px;
+    height: 48px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #a02279;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.6s ease;
+}
+nav button:hover{
+    background: none;
+    border: 1px solid #a02279;
+    color: #a02279;
+
+}
+/* hero section*/
+ 
+.hero-section{
+    padding: 80px 100px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-left,
+.hero-right {
+    flex: 1;
+}
+.hero-right h1{
+    color: #434343;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-top: 102px;
+    text-align: right;
+    text-wrap: nowrap;
+}
+.hero-right {
+    font-size: 48px;
+    font-weight: 400;
+    flex: 1;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    
+    
+}
+.hero-right p{
+    font-size: 18px;
+    font-weight: 400;
+    
+    text-align: right;
+    margin-top: 30px;
+}
+
+.hero-left img{
+   width: 80%;
+   height: auto;
+   margin-top: 50px;
+   
+   display: flex;
+   object-fit: cover;
+    animation-name: pulseAnimation;
+  animation-duration: 2.8s;
+  animation-timing-function: ease;
+  animation-delay: 0.9s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: both;
+}
+.discord-btn{
+    background-color: #a02279;
+    color: #ffffff;
+    margin-top: 48px;
+    width: 170px;
+    height: 48px;
+    border-radius: 10px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: all 0.6s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+}
+/* footer */
+footer{
+    background: #1d1d1e;
+    color: white;
+    display: flex;
+    
+    padding:60px 100px;
+    gap: 60px;
+    justify-content: space-between;
+}
+.social-wrapper{
+    margin-top: 48px;
+    margin-bottom: 30px;
+    display: flex;
+    gap: 32px;
+}
+.copyright-wrapper{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.divone{
+    min-width: 280px;
+}
+.divone h5{
+    font-size: 18px;
+    margin-bottom:24px;
+    font-weight: 700;
+}
+
+.divone li{
+    list-style: none;
+     margin-bottom: 16px;
+      font-weight: 400;
+}
+.divone li a{
+    color: rgba(255, 255, 255, 0.719);
+    text-decoration: none; 
+    transition: all 0.6s ease;
+    cursor: pointer;
+}
+divone li a:hover{
+    color: #a02279;
+
+}
+
+@keyframes pulseAnimation {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+.element {
+  animation-name: pulseAnimation;
+  animation-duration: 2.8s;
+  animation-timing-function: ease;
+  animation-delay: 0.9s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+  animation-fill-mode: both;
+}
+
+
+
+
+
+@media screen and (max-width: 769px) {
+    .nav-wrapper ul{
+        display: none;
+    }
+
+    .connect-button{
+        display: none;
+    }
+    .nav-menu-icon{
+        display: block;
+    }
+    .hero-section{
+        flex-direction: column-reverse;
+        overflow-x: hidden;
+    }
+    .hero-right{
+        justify-content: center;
+    }
+    
+    footer{
+        padding: 60px;
+        flex-direction: column;
+    }
+}
+@media screen and (max-width: 1025px) {
+  .nav-wrapper{
+    padding: 40px 60px;
+  }
+  .hero-section{
+    padding-left: 60px;
+    padding-right: 60px;
+    gap: 60px;
+  }
+  footer{
+    flex-wrap: wrap;
+  }
+  .nav-wrapper ul{
+        display: none;
+    }
+
+    .connect-button{
+        display: none;
+    }
+
+    
+}
+
+@media screen and (max-width: 640px) {
+    .nav-wrapper{
+        padding: 20px;
+    }
+    .nav-logo-img{
+        width: 120px;
+        height: 24px;
+    }
+    .nav-menu-icon{
+        width: 32px;
+        height: 32px;
+    }
+    .hero-right img{
+        width: 90%;
+        height: 50vh;
+    }
+    .hero-section{
+        padding: 40px 20px;
+    }
+    .section-logo{
+        flex-direction: column;
+    }
+    .hero-left h1{
+        font-size: 2.5rem;
+    }
+    .nft-display h3 {
+        font-size: 2.5rem;
+    }
+    .hero-left p{
+        margin-top: 24px;
+        margin-bottom: 24px;
+    }
+    .section-logo{
+        align-items: center;
+        gap: 20px;
+        padding-top:30px ;
+        padding-bottom: 30px;
+    }
+    .learn-more-section{
+        padding: 40px 20px;
+    }
+    footer{
+        padding: 60px 20px;
+    }
+    .learn-more-right img{
+        width: 80%;
+       
+    }
+    .nft-card{
+        width: 100%;
+    }
+    .card-img-wrapper{
+        width: 100%;
+    }
+    .main-card-img{
+        width: 100%;
+    }
+}
+
+
+
+ 
